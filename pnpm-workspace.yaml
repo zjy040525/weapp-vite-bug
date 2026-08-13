@@ -1,0 +1,25 @@
+minimumReleaseAge: 0
+catalogs:
+  build:
+    weapp-vite: ^6.19.4
+  bundling:
+    tailwindcss: ^4.3.3
+    weapp-tailwindcss: ^5.2.13
+  dev:
+    '@weapp-vite/dashboard': ^6.19.4
+    typescript: ^6.0.3
+    vue-component-type-helpers: ^3.3.9
+  lint:
+    '@icebreakers/eslint-config': ^7.0.2
+    '@icebreakers/stylelint-config': ^5.0.3
+    eslint: ^10.8.1
+    stylelint: ^17.14.1
+  prod:
+    wevu: ^6.19.4
+  script:
+    vue-tsc: ^3.3.9
+  types:
+    '@types/node': ^26.2.0
+    miniprogram-api-typings: ^5.2.3
+allowBuilds:
+  esbuild: true

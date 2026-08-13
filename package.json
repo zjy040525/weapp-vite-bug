@@ -1,0 +1,43 @@
+{
+  "name": "weapp-vite-build-environment",
+  "type": "module",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "wv dev",
+    "dev:open": "wv dev -o",
+    "dev:ui": "wv dev --ui",
+    "dev:open:ui": "wv dev --ui -o",
+    "build": "wv build",
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix",
+    "typecheck": "vue-tsc --noEmit -p .weapp-vite/tsconfig.app.json",
+    "open": "wv open",
+    "stylelint": "stylelint \"src/**/*.{css,scss,vue,wxss}\" --allow-empty-input",
+    "stylelint:fix": "stylelint \"src/**/*.{css,scss,vue,wxss}\" --fix --allow-empty-input",
+    "postinstall": "wv prepare"
+  },
+  "devDependencies": {
+    "@icebreakers/eslint-config": "catalog:lint",
+    "@icebreakers/stylelint-config": "catalog:lint",
+    "@types/node": "catalog:types",
+    "@weapp-vite/dashboard": "catalog:dev",
+    "eslint": "catalog:lint",
+    "miniprogram-api-typings": "catalog:types",
+    "stylelint": "catalog:lint",
+    "tailwindcss": "catalog:bundling",
+    "typescript": "catalog:dev",
+    "vue-component-type-helpers": "catalog:dev",
+    "vue-tsc": "catalog:script",
+    "weapp-tailwindcss": "catalog:bundling",
+    "weapp-vite": "catalog:build",
+    "wevu": "catalog:prod"
+  },
+  "devEngines": {
+    "packageManager": {
+      "name": "pnpm",
+      "version": ">=11.21.0 <12.0.0",
+      "onFail": "download"
+    }
+  }
+}
