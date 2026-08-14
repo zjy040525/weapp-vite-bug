@@ -1,0 +1,22 @@
+cleanupUnusedCatalogs: true
+minimumReleaseAge: 0
+allowBuilds:
+  '@swc/core': true
+  esbuild: true
+catalogs:
+  buildtools:
+    weapp-vite: ^6.20.1
+  cli:
+    '@icebreakers/eslint-config': ^7.0.2
+    '@icebreakers/stylelint-config': ^5.0.3
+    eslint: ^10.8.1
+    stylelint: ^17.14.1
+    typescript: ^6.0.3
+    vue-tsc: ^3.3.9
+  prod:
+    wevu: ^6.20.1
+  types:
+    '@types/node': ^26.2.0
+    miniprogram-api-typings: ^5.2.3
+  weapp:
+    '@weapp-vite/dashboard': ^6.20.1
